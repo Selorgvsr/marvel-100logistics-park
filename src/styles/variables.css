@@ -1,0 +1,56 @@
+/*
+ * Design tokens — every value is taken from the Marvel 100 design source.
+ */
+:root {
+  /* Brand purples */
+  --color-primary: #372B54; /* bands, CTAs, deep headings */
+  --color-primary-700: #4A3D6B; /* tile labels, badges */
+  --color-primary-750: #3E3360; /* Land tile labels */
+  --color-accent: #65558F; /* accent text, icons, header Contact */
+  --color-accent-soft: #786A9D; /* footer legal line */
+
+  /* Lavender surfaces */
+  --color-lavender-300: #C9BEEA; /* large step numbers */
+  --color-lavender-200: #DDD6F3; /* borders */
+  --color-lavender-100: #EAE4FA; /* tiles and cards */
+  --color-lavender-50: #F2EEFC; /* footer */
+
+  /* Image frames and overlays */
+  --color-hero-slate: #3A3A3A;
+  --color-hero-plum: #2A2340;
+  --color-overlay: rgba(20, 16, 32, 0.42);
+  --color-overlay-strong: rgba(20, 16, 32, 0.5);
+  --color-overlay-gradient: linear-gradient(to top, rgba(20, 16, 32, 0.78), rgba(20, 16, 32, 0.1) 70%);
+
+  /* Neutrals */
+  --color-white: #FFFFFF;
+  --color-surface-header: #FEFCFA;
+  --color-text: #1E1E1E;
+  --color-heading: #111111;
+  --color-ink: #222222;
+  --color-body: #2A2A2A;
+  --color-text-strong: #333333;
+  --color-text-soft: #444444;
+  --color-muted: #555555;
+  --color-muted-light: #666666;
+  --color-divider: #E4E4E4;
+
+  /* Text and lines on the purple band */
+  --color-on-dark-muted: rgba(255, 255, 255, 0.85);
+  --color-on-dark-subtle: rgba(255, 255, 255, 0.75);
+  --color-on-dark-line: rgba(255, 255, 255, 0.55);
+  --color-grid-line: rgba(255, 255, 255, 0.32);
+
+  /* Feedback (app screens only) */
+  --color-error: #B3261E;
+  --color-error-surface: #FDECEC;
+
+  /* Typography */
+  --font-base: 'Open Sans', Arial, sans-serif;
+  --font-alt: 'Inter', Arial, sans-serif;
+  --font-display: 'Jost', 'Open Sans', Arial, sans-serif;
+
+  /* Effects */
+  --shadow-header: 0 4px 8px rgba(0, 0, 0, 0.12);
+  --radius-pill: 999px;
+}
